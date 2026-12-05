@@ -208,7 +208,6 @@ For systems without built-in `starvis2` driver support, a third-party driver can
 
 ## Resources
 
-- User manual: [CAM-MIPIIMX662 User Manual V1.0](./CAM-MIPIIMX662%20User%20ManualV1.0.docx) (pin-out diagrams, PCB drawings, connector locations)
 - Sony IMX662-AAQR datasheet: <https://www.sony-semicon.com/files/62/flyer_security/IMX662-AAQR_Flyer.pdf>
 - Raspberry Pi camera software documentation: <https://www.raspberrypi.com/documentation/accessories/camera-software.html>
 
