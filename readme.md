@@ -9,7 +9,7 @@ Both variants use the same IMX662-AAQR sensor and ship with the same wide-angle 
 | SKU | PCB size | MIPI CSI-2 | FPC cable (for Pi 5 / CM5 / CM4) |
 | --- | --- | --- | --- |
 | CAM-MIPIIMX662-39x39 | 39 mm × 39 mm | 2 lanes | 15-pin (1.0 mm) to 22-pin (0.5 mm), same-side contact cable |
-| CAM-MIPIIMX662-32x32 | 32 mm × 32 mm | 4 lanes | 22-pin, 0.5 mm pitch, opposite-side contact cable |
+| CAM-MIPIIMX662-25x25 | 25 mm × 25 mm | 4 lanes | 22-pin, 0.5 mm pitch, opposite-side contact cable |
 
 A Raspberry Pi compatible MIPI CSI-2 camera board based on the Sony **IMX662-AAQR** CMOS image sensor with second-generation **STARVIS 2** back-illuminated pixel technology. It delivers high sensitivity, enhanced near-infrared (NIR) sensitivity, excellent low-light performance and improved high dynamic range (HDR), making it suitable for surveillance, factory automation, industrial imaging and embedded vision.
 
@@ -51,7 +51,7 @@ A Raspberry Pi compatible MIPI CSI-2 camera board based on the Sony **IMX662-AAQ
 
 | Item | Specification |
 | --- | --- |
-| Size | CAM-MIPIIMX662-32x32: 32 mm × 32 mm. CAM-MIPIIMX662-39x39: 39 mm × 39 mm |
+| Size | CAM-MIPIIMX662-25x25: 25 mm × 25 mm. CAM-MIPIIMX662-39x39: 39 mm × 39 mm |
 | Weight | Approx. 4 g (typical) |
 | Mounting holes | 4 × Ø2 mm. Refer to the mechanical drawing in the user manual for hole positions and keep-out areas |
 | Lens | Wide-angle lens, manual focus |
@@ -83,7 +83,7 @@ A Raspberry Pi compatible MIPI CSI-2 camera board based on the Sony **IMX662-AAQ
 | 14 | SDA | Data input, SIO_D of SCCB |
 | 15 | 3.3V Power | Power supply |
 
-### CAM-MIPIIMX662-32x32 (22-pin, 4-lane)
+### CAM-MIPIIMX662-25x25 (22-pin, 4-lane)
 
 | Pin | Symbol | Description |
 | --- | --- | --- |
@@ -128,7 +128,7 @@ The `starvis2` overlay tells the system which sensor is connected and defines th
 | SKU | Connected to CSI1 (default) | Connected to CSI0 |
 | --- | --- | --- |
 | CAM-MIPIIMX662-39x39 (2-lane) | `dtoverlay=starvis2` | `dtoverlay=starvis2,cam0` |
-| CAM-MIPIIMX662-32x32 (4-lane) | `dtoverlay=starvis2,4lane` | `dtoverlay=starvis2,4lane,cam0` |
+| CAM-MIPIIMX662-25x25 (4-lane) | `dtoverlay=starvis2,4lane` | `dtoverlay=starvis2,4lane,cam0` |
 
 Connector notes:
 
