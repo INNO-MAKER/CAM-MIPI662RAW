@@ -211,9 +211,18 @@ For systems without built-in `starvis2` driver support, a third-party driver can
 - Sony IMX662-AAQR datasheet: <https://www.sony-semicon.com/files/62/flyer_security/IMX662-AAQR_Flyer.pdf>
 - Raspberry Pi camera software documentation: <https://www.raspberrypi.com/documentation/accessories/camera-software.html>
 
-## Support
+## Contact Us
 
-If you have any suggestions, ideas, code or tools, feel free to contact us. The user manual will be updated and your name and e-mail will be recorded in the revision list.
+| Channel | Contact |
+| :--- | :--- |
+| Web | [www.inno-maker.com](https://www.inno-maker.com) |
+| Sales | `sales@inno-maker.com` |
+| Support | `support@inno-maker.com` |
 
-- support@inno-maker.com
-- sales@inno-maker.com
+<br>
+
+<p align="center">
+  <a href="https://github.com/INNO-MAKER/Buy-From-Amazon"><img src="https://img.shields.io/badge/Shop%20on-Amazon-FF9900?style=for-the-badge" alt="Shop on Amazon"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.inno-maker.com"><img src="https://img.shields.io/badge/Shop%20on-INNOMAKER-FF9900?style=for-the-badge" alt="Shop on INNOMAKER"></a>
+</p>
